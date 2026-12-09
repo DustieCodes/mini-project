@@ -360,6 +360,51 @@ SMALLER SCREENS
   }
 
   input, textarea {
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 375px) {
+  a {
+    font-size: 12px;
+  }
+
+  .course {
+    gap: 4px;
+  }
+
+  .course__title {
+    margin-left: 0;
+    font-size: 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero__img--wrapper {
+    max-width: 500px;
+  }
+
+  .hero__description {
+    margin-left: 0;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .section__description {
+    flex-direction: column;
+  }
+
+  .section__description--wrapper {
+    width: 100%;
+  }
+
+  input, textarea {
+    width: 100%;
+    max-width: 400px;
   }
 }
